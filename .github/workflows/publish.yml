@@ -15,6 +15,7 @@ permissions:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     # Publishing waits for a reviewer's approval, and runs only for v* tags.
     environment: npm
     steps:
